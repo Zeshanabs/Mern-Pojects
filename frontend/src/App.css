@@ -1,0 +1,10 @@
+/* Custom helper styles to support the main layout */
+.main-layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex-grow: 1;
+}
